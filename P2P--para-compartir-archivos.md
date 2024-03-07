@@ -19,3 +19,7 @@ El flujo del post file permite al usuario almacenar los archivos que tiene dispo
 
 ![PostFiles](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/14186c06-0e48-4790-b2c1-2e10ccb62b80)
 
+## Fetch
+El flujo del fetch tiene como proposito almacenar en un log la lista de peers dispinibles en la red y actualizar la lista del peer, eventualmente puede darse el caso que la topologia sea un grafo completo.
+
+![Fetch](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/96540aa9-b5d9-4108-bac8-9616c3e73525)
