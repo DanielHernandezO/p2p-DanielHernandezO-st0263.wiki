@@ -12,14 +12,22 @@ Para los servicios desarrollados en go se siguio las pautas de la arquitectura h
 ## Join
 En el flujo del join un peer trata de unirse a la reed mediante algun peer que ya conoce y funciona de la siguiente manera
 
-![join](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/e11d84a6-94d1-4cc9-bf83-a7fb070f0b0a)
+![JoinP2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/9ab034a6-a274-41c2-bcd6-b473e344e566)
 
 ## Post Files
 El flujo del post file permite al usuario almacenar los archivos que tiene disponible 
 
-![PostFiles](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/14186c06-0e48-4790-b2c1-2e10ccb62b80)
+![PostFilesP2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/b082b546-9b5d-4358-9ad4-f4938d1879fb)
 
 ## Fetch
 El flujo del fetch tiene como proposito almacenar en un log la lista de peers dispinibles en la red y actualizar la lista del peer, eventualmente puede darse el caso que la topologia sea un grafo completo.
 
 ![Fetch](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/96540aa9-b5d9-4108-bac8-9616c3e73525)
+
+## Search
+El flujo del search se encarga de buscar el archivo en los que esta ofreciendo el peer y si lo encuentra lo publica en la cola con la ip y el puerto de quien lo solicito. Ademas, este flujo hace el flooding de la peticion a los demas peers.
+
+![SearchP2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/a084c6d6-ca96-4f34-ae14-6c91c109a5bd)
+
+
+
