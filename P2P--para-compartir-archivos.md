@@ -29,5 +29,9 @@ El flujo del search se encarga de buscar el archivo en los que esta ofreciendo e
 
 ![SearchP2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/a084c6d6-ca96-4f34-ae14-6c91c109a5bd)
 
+**Nota:** cada cliente agrega un id unico que incluye la ip para que el serach pueda validar si ya proceso la peticion y evitar loops
 
+## Download
+El flujo del download se encarga de tomar las epticiones encoladas en la cola y procesarlas al enviar el archivo a los otros peers que lo solicitaron.
 
+![Download](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/f9607c03-8ddd-4360-abce-d3a6de31688b)
