@@ -10,6 +10,8 @@ Durante este proyecto, se diseñó la estructura de un nodo destinado a la creac
 # Diagrama C4
 ![C4P2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/9951e686-e1ba-4b8e-8ec9-0dce7440d6e4)
 
+frameworks usados:
+- gingonic
 
 Para los servicios desarrollados en go se siguio las pautas de la arquitectura hexagonal y para el servicio desarrollado en python no se siguio una arquitectura especifica.
 ## Arquitectura hexagonal
@@ -45,4 +47,5 @@ El flujo del download se encarga de tomar las epticiones encoladas en la cola y 
 
 # Aspectos a mejorar
 - Implementar el boostrap de los servidores y del cliente usando docker para no tener un script dependiente.
-- La interaccion con el usuario porque se puede dar el caso en que se le diga que se esta descargando el archivo pero ya se descargo o que no se pudo desargar por algun problema con el peer que lo contiene (tolerancia a fallos y transparencia)
+- La interaccion con el usuario porque se puede dar el caso en que se le diga que se esta descargando el archivo pero ya se descargo o que no se pudo desargar por algun problema con el peer que lo contiene
+- Logs
