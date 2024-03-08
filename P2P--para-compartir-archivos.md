@@ -1,3 +1,9 @@
+# info de la materia: st0263[Topicos en telematica]
+###  Estudiante(s): Daniel Andres Hernandez Oyola, dahernando@eafit.edu.co
+###  Profesor: Juan Carlos Montoya, jcmontoy@eafit.edu.co
+
+# P2P para compartir archivos
+
 Durante este proyecto, se diseñó la estructura de un nodo destinado a la creación de una red descentralizada peer-to-peer con el propósito de intercambiar de archivos. Se explicará su funcionamiento a través de la interacción entre dos peers; sin embargo, es importante destacar que más peers pueden unirse a la red siguiendo el mismo patrón de comportamiento.
 
 # Diagrama C4
@@ -35,3 +41,6 @@ El flujo del search se encarga de buscar el archivo en los que esta ofreciendo e
 El flujo del download se encarga de tomar las epticiones encoladas en la cola y procesarlas al enviar el archivo a los otros peers que lo solicitaron.
 
 ![Download](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/f9607c03-8ddd-4360-abce-d3a6de31688b)
+
+# Aspectos a mejorar
+Un aspecto a mejorar es implementar el boostrap de los servidores y del cliente usando docker para no tener un script dependiente.
