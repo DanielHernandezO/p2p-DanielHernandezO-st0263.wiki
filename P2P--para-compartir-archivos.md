@@ -11,7 +11,9 @@ Durante este proyecto, se diseñó la estructura de un nodo destinado a la creac
 ![C4P2P](https://github.com/DanielHernandezO/p2p-DanielHernandezO-st0263/assets/54194477/9951e686-e1ba-4b8e-8ec9-0dce7440d6e4)
 
 frameworks usados:
-- gingonic
+- gingonic: maneja la concurrencia internamente con el uso de gorutines
+
+**Note:** se usaron operaciones de Mutex para bloquear hilos cuando se accede a operaciones de escritura o lectura en CPU para evitar conflictos
 
 Para los servicios desarrollados en go se siguio las pautas de la arquitectura hexagonal y para el servicio desarrollado en python no se siguio una arquitectura especifica.
 ## Arquitectura hexagonal
