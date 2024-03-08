@@ -1,4 +1,4 @@
-# info de la materia: st0263[Topicos en telematica]
+# Info de la materia: st0263[Topicos en telematica]
 ###  Estudiante(s): Daniel Andres Hernandez Oyola, dahernando@eafit.edu.co
 ###  Profesor: Juan Carlos Montoya, jcmontoy@eafit.edu.co
 
